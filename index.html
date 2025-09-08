@@ -1,39 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Search & Add Form</title>
+    <title>Search Form with Formspree</title>
 </head>
 <body>
-
-  <h2>Search and Submit Form</h2>
-
-  <form action="https://formspree.io/f/movnpdbj" method="POST">
-    <!-- Search Input -->
-    <label for="search">Search:</label>
-    <input type="text" id="search" name="search" required>
-
-    <!-- Add Button (Just adds another field dynamically) -->
-    <button type="button" onclick="addInput()">Add</button>
-
-    <div id="additional-fields"></div>
-
-    <!-- Submit Button -->
-    <br><br>
-    <button type="submit">Submit</button>
-  </form>
-
-  <script>
-    function addInput() {
-      const container = document.getElementById('additional-fields');
-      const input = document.createElement('input');
-      input.type = 'text';
-      input.name = 'extra[]';
-      input.placeholder = 'Additional info';
-      container.appendChild(document.createElement('br'));
-      container.appendChild(input);
-    }
-  </script>
-
+    <h2>Search</h2>
+    <form action="https://formspree.io/f/movnpdbj" method="POST">
+        <input type="text" name="query" placeholder="Type your search here..." required />
+        <button type="submit">Search</button>
+    </form>
 </body>
 </html>
